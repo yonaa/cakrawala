@@ -23,7 +23,7 @@ Dua alat yang terpisah masing-masing punya puluhan layar: satu memantau berita d
 | Hubungan | Siapa membicarakan apa? | Dua layar analisis jaringan |
 | Bahan | Apa isi dokumen, rekaman, catatan, dan tabel kita? | Pustaka teks, dokumen, audio, database, API |
 | Tanya | Apa jawabannya, dan dari mana? | Chat dan pemilih sumber |
-| Laporan | Apa yang disampaikan ke pimpinan? | Laporan, tinjauan draf, arsip |
+| Laporan | Apa yang disampaikan ke pimpinan? | Laporan, tinjauan draf, arsip, templat, jadwal |
 | Pengaturan | Sumber, kata risiko, dan hak siapa? | Crawler, kamus, pengguna, peran, matriks izin |
 
 ## Yang membuatnya mudah
@@ -39,12 +39,13 @@ Dua alat yang terpisah masing-masing punya puluhan layar: satu memantau berita d
 ## Batasnya
 
 - Hasil cek kutipan (cocok atau tidak cocok) adalah contoh yang disiapkan, bukan hitungan otomatis.
-- Arsip disusun ulang dari kabar dan bahan yang sudah ada pada hari itu.
+- Arsip hari-hari lalu disusun ulang dari kabar dan bahan yang sudah ada saat itu. Laporan yang Anda setujui disimpan persis seperti saat disetujui.
+- Jadwal dan penerima hanya contoh; demo ini tidak mengirim pesan ke siapa pun.
 - Jawaban disusun dengan aturan, bukan model AI.
 - Nilai risiko hanya menghitung kata. Sindiran dan konteks tidak terbaca, jadi orang tetap perlu memeriksa.
 - Hanya kabar umum tentang perusahaan. Nama penulis unggahan tidak disimpan.
 - Pengenalan nama memakai daftar dan pola, bukan model. Orang hanya dikenali dari perannya; nama pribadi tidak dikumpulkan.
-- Belum dibuat dari rancangan awal: kategori ujaran kebencian, templat dan jadwal laporan, jadwal pengumpulan, log crawler dan pipeline, pengaturan koneksi database dan API, gabung dokumen, templat prompt, berbagi percakapan, analitik pemakaian, pengelolaan ruang kerja dan pengguna.
+- Belum dibuat dari rancangan awal: kategori ujaran kebencian, jadwal pengumpulan, log crawler dan pipeline, pengaturan koneksi database dan API, gabung dokumen, templat prompt, berbagi percakapan, analitik pemakaian, pengelolaan ruang kerja dan pengguna.
 - Tidak dibuat di demo ini: masuk, lupa sandi, pengaturan model, pemantauan dark web, dan pelacakan akun pribadi.
 
 ## Mengerjakannya
