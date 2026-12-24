@@ -34,7 +34,7 @@ Dua alat yang terpisah masing-masing punya puluhan layar: satu memantau berita d
 4. Laporan pagi tersusun sendiri dari tiga isu paling berisiko. Orang tinggal memeriksa dan menyetujui.
 5. Hak tiap peran benar-benar berlaku, bukan hanya tabel.
 6. Istilah sehari-hari: "kata risiko", bukan "kamus ancaman"; "sumber berhenti", bukan "crawler gagal".
-7. Angka perusahaan tersambung ke [Simpul](https://yonaa.github.io/simpul/).
+7. Tersambung dua arah dengan [Simpul](https://yonaa.github.io/simpul/): isu membuka angka perusahaan di sana, dan Simpul menampilkan status isu dari sini.
 
 ## Batasnya
 
