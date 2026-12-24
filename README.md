@@ -12,18 +12,19 @@ Dua alat yang terpisah masing-masing punya puluhan layar: satu memantau berita d
                      |
           tanya, tunjuk pemegang, laporan pagi
 
-## Dari sekitar 80 layar menjadi 9 halaman
+## Dari sekitar 80 layar menjadi 10 halaman
 
 | Halaman | Menjawab | Menggantikan |
 |---|---|---|
 | Hari ini | Apa yang perlu saya tangani? | Dasbor, indeks ancaman berita dan media sosial |
 | Isu | Apa kata orang, apa yang kita tahu, apa yang belum cocok? | Baru: penghubung kedua bagian |
 | Nama | Siapa, lembaga, tempat, dan produk apa yang disebut? | Dua layar pengenalan entitas (NER) |
-| Kabar | Kabar mana, dan kenapa nilainya segitu? | Penjelajah, klasifikasi, tren sentimen, kutipan pembicara, detail |
+| Kabar | Kabar mana, dan kenapa nilainya segitu? | Penjelajah, klasifikasi, tren sentimen, kutipan pembicara, ujaran kebencian, detail |
 | Hubungan | Siapa membicarakan apa, dan apa yang menghubungkan antarisu? | Dua layar analisis jaringan (SNA): jalur tiga kolom, dan jaringan 2D atau 3D |
-| Bahan | Apa isi dokumen, rekaman, catatan, dan tabel kita? | Pustaka teks, dokumen, audio, database, API |
-| Tanya | Apa jawabannya, dan dari mana? | Chat dan pemilih sumber |
-| Laporan | Apa yang disampaikan ke pimpinan? | Laporan, tinjauan draf, arsip, templat, jadwal |
+| Bahan | Apa isi dokumen, rekaman, catatan, dan tabel kita? | Pustaka teks, dokumen, audio dengan transkrip, folder, gabung berkas, database, API |
+| Tanya | Apa jawabannya, dan dari mana? | Chat, pemilih sumber, templat pertanyaan, gaya jawaban, berbagi percakapan |
+| Laporan | Apa yang disampaikan ke pimpinan? | Laporan, tinjauan draf, riwayat versi, arsip, templat, jadwal |
+| Analitik | Apa yang dicari orang, dan bahan apa yang kurang? | Aktivitas pengguna, penilaian jawaban, pemakaian pengetahuan |
 | Pengaturan | Sumber, kata risiko, dan hak siapa? | Crawler, kamus, pengguna, peran, matriks izin |
 
 ## Yang membuatnya mudah
@@ -46,7 +47,11 @@ Dua alat yang terpisah masing-masing punya puluhan layar: satu memantau berita d
 - Hanya kabar umum tentang perusahaan. Nama penulis unggahan tidak disimpan.
 - Kategori di jaringan memakai enam bidang perusahaan, bukan lima kategori di rancangan awal. Tabelnya tidak punya alamat situs, karena kabarnya contoh.
 - Pengenalan nama memakai daftar dan pola, bukan model. Orang hanya dikenali dari perannya; nama pribadi tidak dikumpulkan.
-- Belum dibuat dari rancangan awal: kategori ujaran kebencian, jadwal pengumpulan, log crawler dan pipeline, pengaturan koneksi database dan API, gabung dokumen, templat prompt, berbagi percakapan, analitik pemakaian, pengelolaan ruang kerja dan pengguna.
+- Kategori ujaran kebencian adalah label contoh, bukan hasil deteksi. Bagian yang menyerang disamarkan.
+- Rekaman tidak punya berkas suara; teksnya dibacakan suara komputer kalau browser punya suara Indonesia.
+- Riwayat pertanyaan di Analitik adalah contoh, ditambah yang ditanyakan di demo ini. Terjawab atau tidaknya dihitung dari bahan yang ada.
+- Berbagi jawaban hanya berlaku di browser yang sama.
+- Belum dibuat dari rancangan awal: kata kunci dan jadwal pengumpulan, log crawler dan pipeline, pengaturan koneksi database dan API, pengelolaan ruang kerja, menambah pengguna dan peran, profil, log masuk, pengaturan umum dan fitur, impor kata risiko.
 - Tidak dibuat di demo ini: masuk, lupa sandi, pengaturan model, pemantauan dark web, dan pelacakan akun pribadi.
 
 ## Mengerjakannya
