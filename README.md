@@ -12,13 +12,14 @@ Dua alat yang terpisah masing-masing punya puluhan layar: satu memantau berita d
                      |
           tanya, tunjuk pemegang, laporan pagi
 
-## Dari sekitar 80 layar menjadi 8 halaman
+## Dari sekitar 80 layar menjadi 9 halaman
 
 | Halaman | Menjawab | Menggantikan |
 |---|---|---|
 | Hari ini | Apa yang perlu saya tangani? | Dasbor, indeks ancaman berita dan media sosial |
 | Isu | Apa kata orang, apa yang kita tahu, apa yang belum cocok? | Baru: penghubung kedua bagian |
-| Kabar | Kabar mana, dan kenapa nilainya segitu? | Penjelajah, klasifikasi, kutipan, detail |
+| Nama | Siapa, lembaga, tempat, dan produk apa yang disebut? | Dua layar pengenalan entitas (NER) |
+| Kabar | Kabar mana, dan kenapa nilainya segitu? | Penjelajah, klasifikasi, tren sentimen, detail |
 | Hubungan | Siapa membicarakan apa? | Dua layar analisis jaringan |
 | Bahan | Apa isi dokumen, rekaman, catatan, dan tabel kita? | Pustaka teks, dokumen, audio, database, API |
 | Tanya | Apa jawabannya, dan dari mana? | Chat dan pemilih sumber |
@@ -40,7 +41,9 @@ Dua alat yang terpisah masing-masing punya puluhan layar: satu memantau berita d
 - Jawaban disusun dengan aturan, bukan model AI.
 - Nilai risiko hanya menghitung kata. Sindiran dan konteks tidak terbaca, jadi orang tetap perlu memeriksa.
 - Hanya kabar umum tentang perusahaan. Nama penulis unggahan tidak disimpan.
-- Masuk, lupa sandi, dan pengaturan model tidak dibuat di demo ini.
+- Pengenalan nama memakai daftar dan pola, bukan model. Orang hanya dikenali dari perannya; nama pribadi tidak dikumpulkan.
+- Belum dibuat dari rancangan awal: kutipan pembicara dan kategori ujaran kebencian, arsip dan templat laporan, jadwal pengumpulan, log crawler dan pipeline, pengaturan koneksi database dan API, gabung dokumen, templat prompt, berbagi percakapan, analitik pemakaian, pengelolaan ruang kerja dan pengguna.
+- Tidak dibuat di demo ini: masuk, lupa sandi, pengaturan model, pemantauan dark web, dan pelacakan akun pribadi.
 
 ## Mengerjakannya
 
