@@ -42,7 +42,7 @@ const BAHAN = ISU.flatMap(i => i.dl.map(([k, t, f], j) => { const r = rnd('b' + 
 const bh = Object.fromEntries(BAHAN.map(b => [b.id, b]));
 bh['susu-d0'].yakin = 71; bh['susu-d0'].st = 'periksa'; bh['lahan-d1'].yakin = 69; bh['lahan-d1'].st = 'periksa';
 const PERAN = { analis: 'Analis', pimpinan: 'Pimpinan', perusahaan: 'Perusahaan', pengelola: 'Pengelola sistem' };
-const HAK = [['isu', 'Mengubah status isu dan pemegangnya', [1, 1, 1, 0]], ['tulis', 'Menyunting laporan', [1, 1, 0, 0]], ['setuju', 'Menyetujui laporan', [0, 1, 0, 0]], ['bahan', 'Menambah dan memperbaiki bahan', [1, 0, 1, 0]], ['kata', 'Mengatur kata risiko', [1, 0, 0, 1]], ['sumber', 'Mengatur sumber berita', [0, 0, 0, 1]]];
+const HAK = [['isu', 'Mengubah status isu dan pemegangnya', [1, 1, 1, 0]], ['tulis', 'Menyunting laporan', [1, 1, 0, 0]], ['setuju', 'Menyetujui laporan', [0, 1, 0, 0]], ['bahan', 'Menambah dan memperbaiki bahan', [1, 0, 1, 0]], ['kata', 'Mengatur kata risiko', [1, 0, 0, 1]], ['sumber', 'Mengatur sumber berita dan pengambilannya', [0, 0, 0, 1]], ['atur', 'Mengatur orang, ruang kerja, koneksi, dan menu', [0, 0, 0, 1]]];
 const TANYA = ['Apa yang terjadi dengan minuman susu?', 'Kenapa paket terlambat di Bekasi?', 'Apa hasil uji udara di Cilegon?', 'Kapan lembur karyawan toko dibayar?', 'Isu mana yang paling berisiko?'];
 /* templat pertanyaan: [isu] diganti judul isu yang dipilih */
 const TPL = [['Ringkasan keadaan', 'Apa yang terjadi dengan [isu]?'], ['Siapa berkata apa', 'Siapa berkata apa soal [isu]?'], ['Yang belum cocok', 'Apa yang belum cocok soal [isu]?'], ['Pesan untuk umum', 'Tulis pesan untuk umum soal [isu]']];

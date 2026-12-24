@@ -25,7 +25,7 @@ Dua alat yang terpisah masing-masing punya puluhan layar: satu memantau berita d
 | Tanya | Apa jawabannya, dan dari mana? | Chat, pemilih sumber, templat pertanyaan, gaya jawaban, berbagi percakapan |
 | Laporan | Apa yang disampaikan ke pimpinan? | Laporan, tinjauan draf, riwayat versi, arsip, templat, jadwal |
 | Analitik | Apa yang dicari orang, dan bahan apa yang kurang? | Aktivitas pengguna, penilaian jawaban, pemakaian pengetahuan |
-| Pengaturan | Sumber, kata risiko, dan hak siapa? | Crawler, kamus, pengguna, peran, matriks izin |
+| Pengaturan | Apa yang dikumpulkan, dari mana, dan siapa boleh apa? | Crawler, kata kunci, jadwal, pipeline, kamus, impor CSV, database dan API, ruang kerja, pengguna, peran, matriks izin, log masuk, profil, fitur |
 
 ## Yang membuatnya mudah
 
@@ -51,7 +51,8 @@ Dua alat yang terpisah masing-masing punya puluhan layar: satu memantau berita d
 - Rekaman tidak punya berkas suara; teksnya dibacakan suara komputer kalau browser punya suara Indonesia.
 - Riwayat pertanyaan di Analitik adalah contoh, ditambah yang ditanyakan di demo ini. Terjawab atau tidaknya dihitung dari bahan yang ada.
 - Berbagi jawaban hanya berlaku di browser yang sama.
-- Belum dibuat dari rancangan awal: kata kunci dan jadwal pengumpulan, log crawler dan pipeline, pengaturan koneksi database dan API, pengelolaan ruang kerja, menambah pengguna dan peran, profil, log masuk, pengaturan umum dan fitur, impor kata risiko.
+- Pengaturan bagian pengelola adalah contoh: jadwal, uji koneksi, catatan pengambilan, dan riwayat masuk tidak menghubungi sistem sungguhan. Hak akses hanya dijaga di browser.
+- Sengaja tidak dibuat: halaman masuk dan lupa kata sandi, pengelolaan model AI, dark web, dan pelacakan akun pribadi.
 - Tidak dibuat di demo ini: masuk, lupa sandi, pengaturan model, pemantauan dark web, dan pelacakan akun pribadi.
 
 ## Mengerjakannya
