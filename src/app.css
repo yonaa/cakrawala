@@ -33,3 +33,6 @@ mark{background:var(--wsoft);color:var(--warn);border-radius:4px;padding:0 3px}.
 #toast>i{background:color-mix(in srgb,#f58020 85%,var(--canvas))}
 .pkb{display:contents}.lgk.jln~.pkb{display:none}.lgk{font-size:13px;color:var(--muted)}.lgk summary{cursor:pointer;width:max-content;max-width:100%;font-weight:600;border-radius:6px}.lgk summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.pkj,.lgk.jln .pks{display:none}.lgk.jln .pkj{display:inline-block;background:linear-gradient(100deg,var(--muted) 30%,var(--strong) 50%,var(--muted) 70%) 125% 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:pks 1.6s linear infinite}@keyframes pks{to{background-position:-125% 0}}
 .lgk ol{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}.lgk li{display:flex;align-items:center;gap:8px}.lgk li .ic{color:var(--accent);flex:none}.lgk.jln li{animation:pkl .25s ease-out calc(var(--i)*330ms) backwards}@keyframes pkl{from{opacity:0;transform:translateY(-4px)}}
+/* larger click and touch area, same look */
+.lk,.link,.ln{position:relative}.lk::after,.link::after,.ln::after{content:"";position:absolute;inset:-4px}@media(pointer:coarse){.lk::after,.link::after,.ln::after{inset:-10px -4px}}
+@media(max-width:700px){:has(>svg.map){overflow-x:auto}svg.map{width:auto;min-width:700px;max-width:none}}
