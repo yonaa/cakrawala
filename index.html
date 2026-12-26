@@ -59,6 +59,7 @@ footer{padding:32px 0 48px;font-size:14px;color:var(--muted)}
 .logo{white-space:nowrap}@media(max-width:480px){header .w{gap:8px}.btn.s{padding:0 12px}}
 #th:hover{border-color:var(--accent-g);color:var(--accent)}
 #th:focus-visible{outline:3px solid var(--accent-g);outline-offset:3px}
+.bhs{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:10px;margin-left:auto}.bhs button{min-width:40px;min-height:36px;padding:0 8px;border:0;border-radius:7px;background:none;color:var(--muted);font:700 14px 'Libre Franklin',sans-serif;cursor:pointer}.bhs button[aria-pressed=true]{background:var(--asoft);color:var(--accent)}.bhs button:focus-visible{outline:3px solid var(--accent-g);outline-offset:2px}.bhs+#th{margin-left:0}@media(max-width:480px){.bhs button{min-width:34px;padding:0 4px}header .btn.s{display:none}}
 </style>
 <script>
 (() => {
@@ -72,7 +73,7 @@ footer{padding:32px 0 48px;font-size:14px;color:var(--muted)}
     document.querySelectorAll('picture source').forEach(s => { if (s.media !== m) s.media = m; });
     const b = document.getElementById('th'); if (!b) return;
     if (b.dataset.l === String(light())) return; b.dataset.l = light();
-    b.setAttribute('aria-label', light() ? 'Ganti ke mode gelap' : 'Ganti ke mode terang'); b.title = b.getAttribute('aria-label');
+    const en = document.documentElement.lang === 'en'; b.setAttribute('aria-label', light() ? (en ? 'Switch to dark mode' : 'Ganti ke mode gelap') : en ? 'Switch to light mode' : 'Ganti ke mode terang'); b.title = b.getAttribute('aria-label');
     b.innerHTML = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${light() ? '<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.500 10.500z"/>' : '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/>'}</svg>`;
   };
   set();
@@ -85,12 +86,12 @@ footer{padding:32px 0 48px;font-size:14px;color:var(--muted)}
 </script>
 </head>
 <body>
-<header><div class="w"><span class="logo"><svg width="26" height="26" style="color:var(--accent)" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 21h26M8 21a8 8 0 0 1 16 0M16 5v3M5 10l2 2M27 10l-2 2M9 27h14"></path></svg>Cakrawala</span><button id="th" type="button" aria-label="Ganti mode terang atau gelap"></button><a class="btn s" href="demo/">Buka demo</a></div></header>
+<header><div class="w"><span class="logo"><svg width="26" height="26" style="color:var(--accent)" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 21h26M8 21a8 8 0 0 1 16 0M16 5v3M5 10l2 2M27 10l-2 2M9 27h14"></path></svg>Cakrawala</span><div class="bhs" role="group" aria-label="Bahasa / Language"><button type="button" lang="en" aria-label="English" data-b="en">EN</button><button type="button" lang="id" aria-label="Bahasa Indonesia" data-b="id">ID</button></div><button id="th" type="button" aria-label="Ganti mode terang atau gelap"></button><a class="btn s" href="demo/">Buka demo</a></div></header>
 <main>
 <div class="w hero">
   <h1>Tahu apa kata orang, dan apa yang sebenarnya terjadi</h1>
   <p class="lead">Untuk holding yang ingin tahu apa kata orang tentang perusahaannya. Kabar dari luar dan dokumen dari dalam tampil berdampingan di satu isu.</p>
-  <div class="cta"><a class="btn" href="demo/">Buka demo</a><span class="m">Langsung bisa dicoba, tanpa mendaftar. Demo berbahasa Indonesia.</span></div>
+  <div class="cta"><a class="btn" href="demo/">Buka demo</a><span class="m">Langsung bisa dicoba, tanpa mendaftar. Demo dalam bahasa Indonesia dan Inggris.</span></div>
   <picture><source srcset="img/utama-light.webp" media="(prefers-color-scheme:light)"><img src="img/utama-dark.webp" width="2268" height="1418" alt="Halaman Hari ini: peta isu, daftar isu paling berisiko, dan hal yang perlu ditangani"></picture>
 </div>
 <section class="w">
@@ -119,5 +120,17 @@ footer{padding:32px 0 48px;font-size:14px;color:var(--muted)}
   <div class="cta"><a class="btn" href="demo/">Buka demo</a></div></div></div>
 </main>
 <footer><div class="w">Perusahaan, orang, dan semua angka di halaman ini dan di demo adalah fiktif.</div></footer>
+<script>
+/* dua bahasa: pilihan yang sama dipakai demonya (tb-lang) */
+(() => { const EN = {"Cakrawala · kabar luar dan bahan dalam di satu isu": "Cakrawala · outside news and inside material in one issue", "Buka demo": "Open the demo", "Tahu apa kata orang, dan apa yang sebenarnya terjadi": "Know what people say, and what is really going on", "Untuk holding yang ingin tahu apa kata orang tentang perusahaannya. Kabar dari luar dan dokumen dari dalam tampil berdampingan di satu isu.": "For holding companies that want to know what people say about their businesses. News from outside and documents from inside sit side by side in one issue.", "Langsung bisa dicoba, tanpa mendaftar. Demo dalam bahasa Indonesia dan Inggris.": "Try it right away, no sign-up. The demo is in English and Indonesian.", "Halaman Hari ini: peta isu, daftar isu paling berisiko, dan hal yang perlu ditangani": "The Today page: a map of issues, the issues with the highest risk, and what needs attention", "Tiga hal yang membuat tanggapan terlambat": "Three things that slow down a response", "Kabar di luar, buktinya di dalam": "The news is outside, the evidence is inside", "Satu isu menampilkan keduanya berdampingan, lengkap dengan bagian yang belum cocok dan saran langkahnya.": "One issue shows both side by side, with what does not add up and a suggested next step.", "Halaman isu: kabar dari luar di kiri, bahan dari dalam di kanan": "The issue page: news from outside on the left, material from inside on the right", "Nilai risiko tidak bisa dijelaskan": "Nobody can explain the risk score", "Kata yang menambah risiko ditandai langsung di kalimatnya. Ubah bobot satu kata, dan semua nilai dihitung ulang.": "Words that add risk are marked right in the sentence. Change the weight of one word and every score is worked out again.", "Daftar kabar dengan nilai risiko dan kata yang menyebabkannya": "The news list with risk scores and the words behind them", "Laporan pagi disusun dari nol": "The morning report starts from scratch", "Tiga isu paling berisiko sudah tersusun menjadi draf. Tim memeriksa, pimpinan menyetujui.": "The three issues with the highest risk are already in a draft. The team checks it, a decision maker approves it.", "Laporan pagi dengan tiga isu utama dan alur persetujuan": "The morning report with three main issues and the approval steps", "Siapa melakukan apa": "Who does what", "Analis": "Analyst", "Memeriksa kabar dan melengkapi bahan.": "Checks the news and completes the material.", "Humas perusahaan": "Company public relations", "Memegang isu di perusahaannya.": "Owns the issues in their company.", "Pimpinan": "Decision maker", "Menyetujui laporan dan memutuskan langkah.": "Approves the report and decides what to do.", "Coba ini di demo": "Try this in the demo", "Buka Isu, lalu pilih Kabar keracunan minuman susu": "Open Issues, then choose Reports of milk drink poisoning", "Bandingkan kabar dari luar dengan bahan dari dalam.": "Compare the news from outside with the material from inside.", "Buka Tanya, lalu pilih satu pertanyaan": "Open Ask, then choose a question", "Setiap kalimat jawaban punya nomor sumber.": "Every sentence in the answer has a source number.", "Buka Laporan, lalu tekan Kirim untuk disetujui": "Open Reports, then press Submit for approval", "Ganti orang di kanan atas menjadi Hendra untuk menyetujuinya.": "Switch the person at the top right to Hendra to approve it.", "Cocok untuk tim Anda?": "A fit for your team?", "Ini demo konsep. Sumber berita, kata risiko, dan alur persetujuannya bisa disesuaikan. Nilai risiko dan jawaban di demo ini dihitung dengan aturan, bukan model AI. Kalau ada yang menarik atau kurang pas, balas pesan orang yang mengirim tautan ini.": "This is a concept demo. The news sources, risk words and approval steps can be changed to fit you. Risk scores and answers in this demo follow rules, not an AI model. If something looks useful or not quite right, reply to the person who sent you this link.", "Perusahaan, orang, dan semua angka di halaman ini dan di demo adalah fiktif.": "The companies, people and all numbers on this page and in the demo are fictional."};
+  const P = [], W = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); while (W.nextNode()) { const n = W.currentNode, t = n.data.trim(); if (Object.hasOwn(EN, t) && !/SCRIPT|STYLE/.test(n.parentNode.nodeName)) P.push([n, n.data, n.data.replace(t, () => EN[t])]); }
+  const G = [...document.querySelectorAll('main picture')].map(p => { const i = p.querySelector('img'); return [i, p.querySelector('source'), i.alt]; }), J = document.title;
+  const set = b => { const e = b === 'en'; document.documentElement.lang = b; P.forEach(([n, i, x]) => { n.data = e ? x : i; }); document.title = e ? EN[J] : J;
+    G.forEach(([i, s, alt]) => { i.alt = e ? EN[alt] : alt; const f = u => u.replace('-en.webp', '.webp').replace('.webp', e ? '-en.webp' : '.webp'); s.setAttribute('srcset', f(s.getAttribute('srcset'))); i.setAttribute('src', f(i.getAttribute('src'))); });
+    document.querySelectorAll('.bhs button').forEach(x => x.setAttribute('aria-pressed', x.dataset.b === b)); document.getElementById('th').dataset.l = ''; dispatchEvent(new StorageEvent('storage', { key: 'intro-theme' })); };
+  let b = 'id'; try { if (localStorage.getItem('tb-lang') === 'en') b = 'en'; } catch { } set(b);
+  document.querySelector('.bhs').onclick = v => { const x = v.target.dataset.b; if (!x) return; try { localStorage.setItem('tb-lang', x); } catch { } set(x); };
+})();
+</script>
 </body>
 </html>

@@ -4,6 +4,8 @@ Kabar dari luar dan bahan dari dalam, bertemu di satu isu. Demo untuk holding fi
 
 Semua perusahaan, orang, media, dan angka di sini rekaan. Yang Anda ubah hanya tersimpan di browser Anda.
 
+Tampilan dan datanya tersedia dalam bahasa Indonesia dan Inggris; tombol EN / ID ada di bilah atas.
+
 ## Masalahnya
 
 Dua alat yang terpisah masing-masing punya puluhan layar: satu memantau berita dan media sosial, satu lagi menyimpan dokumen dan rekaman. Orang harus menghubungkan keduanya sendiri. Di sini penghubungnya adalah **isu**.
@@ -60,6 +62,7 @@ Dua alat yang terpisah masing-masing punya puluhan layar: satu memantau berita d
 ```sh
 sh build.sh                                   # src/* -> demo/index.html
 JSDOM_PATH=/path/to/jsdom node smoke.js       # membuka semua halaman dan alur
+PLAYWRIGHT=/folder/berisi/playwright node check.mjs   # bahasa Inggris, di Chrome
 ```
 
 Peta: Natural Earth (domain publik).
